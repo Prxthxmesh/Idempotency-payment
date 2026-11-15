@@ -1,0 +1,22 @@
+{
+  "name": "idempotency_practice",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+"scripts": {
+  "migrate": "node --env-file=.env scripts/migrate.js",
+  "provider": "node --env-file=.env src/provider/mockProvider.js",
+  "start": "node --env-file=.env src/server.js",
+  "reconcile": "node --env-file=.env src/jobs/reconcile.js",
+  "cleanup": "node --env-file=.env src/jobs/cleanup.js",
+  "test:dupes": "node --env-file=.env scripts/test-duplicates.js"
+},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.3.0",
+    "pg": "^8.23.1"
+  }
+}
